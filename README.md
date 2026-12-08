@@ -7,7 +7,7 @@
   &nbsp;•&nbsp;
   <a href="./antoine-gousset-cv-2026.pdf">CV</a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/Antgst/Kerno-MVP">KERNO</a>
+  <a href="https://antgst.github.io/#projects">KERNO — présentation</a>
   &nbsp;•&nbsp;
   <a href="https://www.linkedin.com/in/antoinegousset">LinkedIn</a>
   &nbsp;•&nbsp;
@@ -21,6 +21,10 @@
 # Développeur full-stack · SaaS · IA appliquée
 
 **Titulaire du titre professionnel Développeur web et web mobile (RNCP, niveau 5)**, obtenu en novembre 2026 avec les félicitations du jury.
+
+**Recherche pour 2027 :** poste de développeur full-stack junior ou alternance dans le cadre d'une poursuite d'études, à Rennes et dans sa région ou en télétravail.
+
+Stage full-stack chez OKWIND jusqu'en décembre 2026. Ancien directeur adjoint en grande distribution, avec 18 ans d'expérience dans ce secteur.
 
 Je conçois des applications web et des outils logiciels en partant d’un besoin concret : comprendre le problème, cadrer le produit, construire une solution maintenable, la tester et la livrer proprement.
 
@@ -46,7 +50,7 @@ Le projet couvre notamment :
 - API REST, PostgreSQL et Prisma ;
 - tests, documentation et automatisation CI/CD.
 
-[Voir le dépôt KERNO](https://github.com/Antgst/Kerno-MVP)
+**État :** MVP en développement, dépôt privé. [Découvrir KERNO dans mon portfolio](https://antgst.github.io/#projects).
 
 ### Portfolio développeur
 
@@ -68,7 +72,7 @@ En parallèle des applications web, je travaille sur des outils personnels autou
 - la standardisation des workflows Codex, Git et GitHub ;
 - la qualification d’idées SaaS avant investissement en développement.
 
-L’objectif est de rendre l’IA utile dans un vrai cycle d’ingénierie sans lui déléguer aveuglément les décisions sensibles.
+L’objectif est de rendre l’IA utile dans un vrai cycle d’ingénierie sans lui déléguer aveuglément les décisions sensibles. Ces outils personnels ne sont pas présentés comme des produits commercialisés.
 
 ## Stack technique
 
