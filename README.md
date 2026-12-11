@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=185&section=header&text=Antoine%20Gousset&fontSize=46&fontColor=c9d1d9&animation=fadeIn&fontAlignY=38&desc=Full-stack%20%C2%B7%20SaaS%20%C2%B7%20IA%20appliqu%C3%A9e&descAlignY=58&descSize=17" alt="Antoine Gousset — Développeur full-stack, SaaS et IA appliquée" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=185&section=header&text=Antoine%20Gousset&fontSize=46&fontColor=c9d1d9&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20%C2%B7%20Produit%20%26%20IA&descAlignY=58&descSize=17" alt="Antoine Gousset — Développeur Full Stack · Produit &amp; IA" />
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
   &nbsp;•&nbsp;
   <a href="./antoine-gousset-cv-2026.pdf">CV</a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/Antgst/Kerno-MVP">KERNO</a>
+  <a href="https://antgst.github.io/#projects">KERNO — présentation</a>
   &nbsp;•&nbsp;
   <a href="https://www.linkedin.com/in/antoinegousset">LinkedIn</a>
   &nbsp;•&nbsp;
@@ -18,9 +18,13 @@
   <img src="https://komarev.com/ghpvc/?username=Antgst&label=Visites+du+profil&color=1f6feb&style=flat-square" alt="Visites du profil GitHub" />
 </p>
 
-# Développeur full-stack · SaaS · IA appliquée
+# Développeur Full Stack · Produit & IA
 
 **Titulaire du titre professionnel Développeur web et web mobile (RNCP, niveau 5)**, obtenu en novembre 2026 avec les félicitations du jury.
+
+**Disponible dès janvier 2027 :** poste de développeur full-stack junior ou alternance dans le cadre d'une poursuite d'études, à Rennes et dans sa région ou en télétravail.
+
+Stage full-stack chez OKWIND jusqu'en décembre 2026. Ancien directeur adjoint en grande distribution, avec une expérience en management et pilotage opérationnel.
 
 Je conçois des applications web et des outils logiciels en partant d’un besoin concret : comprendre le problème, cadrer le produit, construire une solution maintenable, la tester et la livrer proprement.
 
@@ -46,7 +50,7 @@ Le projet couvre notamment :
 - API REST, PostgreSQL et Prisma ;
 - tests, documentation et automatisation CI/CD.
 
-[Voir le dépôt KERNO](https://github.com/Antgst/Kerno-MVP)
+**État :** MVP en développement, dépôt privé. [Découvrir KERNO dans mon portfolio](https://antgst.github.io/#projects).
 
 ### Portfolio développeur
 
@@ -68,7 +72,7 @@ En parallèle des applications web, je travaille sur des outils personnels autou
 - la standardisation des workflows Codex, Git et GitHub ;
 - la qualification d’idées SaaS avant investissement en développement.
 
-L’objectif est de rendre l’IA utile dans un vrai cycle d’ingénierie sans lui déléguer aveuglément les décisions sensibles.
+L’objectif est de rendre l’IA utile dans un vrai cycle d’ingénierie sans lui déléguer aveuglément les décisions sensibles. Ces outils personnels ne sont pas présentés comme des produits commercialisés.
 
 ## Stack technique
 
@@ -123,7 +127,7 @@ Je privilégie les changements petits et vérifiables, les sources de vérité e
 
 ## Parcours
 
-Avant le développement logiciel, j’ai travaillé pendant **18 ans dans la grande distribution**, jusqu’au poste de directeur adjoint, avec du management d’équipes et du pilotage opérationnel.
+Avant le développement logiciel, j’ai travaillé dans la grande distribution pendant plus de 15 ans, jusqu’au poste de directeur adjoint, avec du management d’équipes et du pilotage opérationnel.
 
 Cette transition vers le logiciel n’efface pas cette expérience : elle me donne un regard très orienté **usage, contraintes terrain, priorités et résultats**.
 
