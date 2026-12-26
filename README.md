@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://antgst.github.io">Portfolio</a>
+  <a href="https://antgst-portfolio-v3.vercel.app">Portfolio</a>
   &nbsp;•&nbsp;
   <a href="./antoine-gousset-cv-2026.pdf">CV</a>
   &nbsp;•&nbsp;
@@ -48,13 +48,13 @@ Le projet couvre notamment :
 
 [Voir le dépôt KERNO](https://github.com/Antgst/Kerno-MVP)
 
-### Portfolio développeur
+### Portfolio V3 — Deep Space
 
-**React · Vite · JavaScript · CSS · Responsive design**
+**Next.js · React · TypeScript · Three.js · React Three Fiber · Tailwind CSS**
 
-Portfolio personnel présentant mon parcours, mes projets et mon positionnement de développeur orienté produit.
+Portfolio personnel et laboratoire d’expérimentation visuelle présentant mon parcours, mes projets et mon positionnement de développeur orienté produit, avec une expérience immersive en 3D.
 
-[Voir le portfolio](https://antgst.github.io) · [Voir le dépôt](https://github.com/Antgst/Antgst.github.io)
+[Voir le portfolio](https://antgst-portfolio-v3.vercel.app)
 
 ### Outils développeur, automatisation et agents IA
 
@@ -146,7 +146,7 @@ Projet full-stack représentatif : [HBnB Evolution](https://github.com/Antgst-Ho
 
 ## Contact
 
-- **Portfolio** : [antgst.github.io](https://antgst.github.io)
+- **Portfolio** : [antgst-portfolio-v3.vercel.app](https://antgst-portfolio-v3.vercel.app)
 - **CV** : [Télécharger le CV](https://antgst.github.io/antoine-gousset-cv-2026.pdf)
 - **LinkedIn** : [linkedin.com/in/antoinegousset](https://www.linkedin.com/in/antoinegousset)
 - **Email** : [ant.gousset@gmail.com](mailto:ant.gousset@gmail.com)
