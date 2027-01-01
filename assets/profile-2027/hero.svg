@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title description">
 <title id="title">Antoine Gousset — Développeur full-stack</title><desc id="description">Développement logiciel, SaaS et IA appliquée. Rennes, France.</desc>
 <defs>
-<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101217"/><stop offset=".62" stop-color="#1b1b22"/><stop offset="1" stop-color="#351b25"/></linearGradient>
-<radialGradient id="light"><stop stop-color="#e74a60" stop-opacity=".24"/><stop offset="1" stop-color="#e74a60" stop-opacity="0"/></radialGradient>
-<linearGradient id="metal" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#803447"/><stop offset=".5" stop-color="#ef7387"/><stop offset="1" stop-color="#ffd5dc"/></linearGradient>
+<linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101217"/><stop offset=".62" stop-color="#1b1b22"/><stop offset="1" stop-color="#39171b"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#dc2626" stop-opacity=".24"/><stop offset="1" stop-color="#dc2626" stop-opacity="0"/></radialGradient>
+<linearGradient id="metal" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#7f1d1d"/><stop offset=".5" stop-color="#f87171"/><stop offset="1" stop-color="#fecaca"/></linearGradient>
 <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#e1c4cb" stroke-opacity=".055" fill="none"/></pattern>
 <clipPath id="crop"><rect width="1000" height="250" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#crop)">
 <rect width="1000" height="250" fill="url(#bg)"/><rect width="1000" height="250" fill="url(#grid)"/>
 <ellipse cx="846" cy="125" rx="255" ry="220" fill="url(#light)"/>
-<g fill="none" stroke="#df8193" stroke-opacity=".12"><path d="M670 -60L980 250M715 -60L1025 250M760 -60L1070 250"/><circle cx="839" cy="125" r="151"/><circle cx="839" cy="125" r="124"/></g>
+<g fill="none" stroke="#f87171" stroke-opacity=".12"><path d="M670 -60L980 250M715 -60L1025 250M760 -60L1070 250"/><circle cx="839" cy="125" r="151"/><circle cx="839" cy="125" r="124"/></g>
 <g transform="translate(839 125)">
-<circle r="84" fill="#17161e" stroke="#89505d" stroke-width="1.2"/><circle r="70" fill="none" stroke="#d78b9d" stroke-opacity=".45" stroke-dasharray="3 7"/>
-<circle r="58" fill="#30202a" stroke="#70404d"/>
+<circle r="84" fill="#17161e" stroke="#7c3539" stroke-width="1.2"/><circle r="70" fill="none" stroke="#f87171" stroke-opacity=".45" stroke-dasharray="3 7"/>
+<circle r="58" fill="#2a1b20" stroke="#723338"/>
 <ellipse rx="120" ry="34" transform="rotate(-32)" fill="none" stroke="url(#metal)" stroke-width="2.1"/>
-<ellipse rx="110" ry="39" transform="rotate(32)" fill="none" stroke="#b65c71" stroke-width="1.1" opacity=".65"/>
-<g fill="none" stroke="#f8e9eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-21 -15L-38 0L-21 15M21 -15L38 0L21 15M8 -19L-8 19"/></g><circle cx="102" cy="-64" r="4.5" fill="#ffb5c3"/><circle cx="-94" cy="59" r="3" fill="#e77186"/>
+<ellipse rx="110" ry="39" transform="rotate(32)" fill="none" stroke="#b8444b" stroke-width="1.1" opacity=".65"/>
+<g fill="none" stroke="#f8e9eb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M-21 -15L-38 0L-21 15M21 -15L38 0L21 15M8 -19L-8 19"/></g><circle cx="102" cy="-64" r="4.5" fill="#fca5a5"/><circle cx="-94" cy="59" r="3" fill="#f87171"/>
 </g>
-<rect x="38" y="35" width="28" height="3" rx="1.5" fill="#ee6078"/>
+<rect x="38" y="35" width="28" height="3" rx="1.5" fill="#ef4444"/>
 <g font-family="Arial, Helvetica, sans-serif">
-<text x="77" y="41" fill="#f3a5b3" font-size="13" font-weight="700" letter-spacing="2.8">DÉVELOPPEMENT LOGICIEL</text>
+<text x="77" y="41" fill="#fca5a5" font-size="13" font-weight="700" letter-spacing="2.8">DÉVELOPPEMENT LOGICIEL</text>
 <text x="36" y="113" fill="#faf7f8" font-size="61" font-weight="700" letter-spacing="-2.1">Antoine Gousset</text>
 <text x="39" y="153" fill="#e4dbe0" font-size="26">Développeur full-stack · SaaS · IA appliquée</text>
 <text x="39" y="185" fill="#c6b7c1" font-size="17">Rennes, France</text>
 </g>
-<path d="M39 215H662" stroke="#a98894" stroke-opacity=".27"/><rect x="39" y="214" width="95" height="2" rx="1" fill="#ee6078"/>
+<path d="M39 215H662" stroke="#a98894" stroke-opacity=".27"/><rect x="39" y="214" width="95" height="2" rx="1" fill="#ef4444"/>
 <g fill="#c28c98"><circle cx="672" cy="215" r="2"/><circle cx="682" cy="215" r="2"/><circle cx="692" cy="215" r="2"/></g>
-</g><rect x=".75" y=".75" width="998.5" height="248.5" rx="15.25" fill="none" stroke="#59404b" stroke-width="1.5"/>
+</g><rect x=".75" y=".75" width="998.5" height="248.5" rx="15.25" fill="none" stroke="#63383c" stroke-width="1.5"/>
 </svg>
