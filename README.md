@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://antgst-portfolio-v3.vercel.app"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="./antoine-gousset-cv-2026.pdf"><strong>CV</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/antoinegousset"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:ant.gousset@gmail.com"><strong>Contact</strong></a>
+  <a href="https://antgst-portfolio-v3.vercel.app"><img src="./assets/profile-2027/link-portfolio.svg" width="160" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="./antoine-gousset-cv-2026.pdf"><img src="./assets/profile-2027/link-cv.svg" width="160" alt="CV" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/antoinegousset"><img src="./assets/profile-2027/link-linkedin.svg" width="160" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:ant.gousset@gmail.com"><img src="./assets/profile-2027/link-contact.svg" width="160" alt="Contact" /></a>
 </p>
 
 **Développeur full-stack diplômé (DWWM, RNCP niveau 5)**, avec une expérience professionnelle chez OKWIND. Je conçois des applications web, des API et des outils d'automatisation, en associant développement logiciel, qualité technique et compréhension des besoins métier.
@@ -50,54 +50,11 @@
 
 ## Compétences techniques
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Front-end</strong><br/>
-      <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&amp;theme=dark" height="32" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS" /><br/>
-      JavaScript · TypeScript · React · Next.js · Tailwind CSS
-    </td>
-    <td width="50%" valign="top">
-      <strong>Back-end &amp; API</strong><br/>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,python,php,symfony&amp;theme=dark" height="32" alt="Node.js, Express, Python, PHP, Symfony" /><br/>
-      Node.js · Express · Python · PHP · Symfony · REST
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>Données</strong><br/>
-      <img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite&amp;theme=dark" height="32" alt="PostgreSQL, Prisma, MySQL, SQLite" /><br/>
-      PostgreSQL · Prisma · SQL · MySQL · SQLite
-    </td>
-    <td valign="top">
-      <strong>DevOps &amp; qualité</strong><br/>
-      <img src="https://skillicons.dev/icons?i=docker,linux,githubactions,gitlab&amp;theme=dark" height="32" alt="Docker, Linux, GitHub Actions, GitLab" /><br/>
-      Docker · Linux · CI/CD · Playwright · Tests d'intégration
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>IA &amp; automatisation</strong><br/>
-      <img src="https://skillicons.dev/icons?i=python,bash,powershell&amp;theme=dark" height="32" alt="Python, Bash, PowerShell" /><br/>
-      Agents IA · Scripts · Orchestration de workflows
-    </td>
-    <td valign="top">
-      <strong>Fondamentaux</strong><br/>
-      <img src="https://skillicons.dev/icons?i=c,git,bash&amp;theme=dark" height="32" alt="C, Git, Bash" /><br/>
-      C · Shell · Git · Algorithmique · Structures de données
-    </td>
-  </tr>
-</table>
+<img src="./assets/profile-2027/skills.svg" width="1000" alt="Front-end : JavaScript, TypeScript, React, Next.js, Tailwind CSS. Back-end et API : Node.js, Express, Python, PHP, Symfony, REST. Données : PostgreSQL, Prisma, SQL, MySQL, SQLite. DevOps et qualité : Docker, Linux, GitHub Actions, GitLab CI, Playwright, tests. IA et automatisation : agents IA, scripts, orchestration de workflows. Fondamentaux : C, Git, Shell, algorithmique, structures de données." />
 
 ## Parcours professionnel & formation
 
-| Période | Parcours |
-| :-- | :-- |
-| **2027** | **ENI École Informatique** — CDA, RNCP niveau 6 · Admission confirmée |
-| **2026** | **OKWIND** — Stage full-stack · React, TypeScript, Symfony, API Platform, tests et CI/CD |
-| **2025–2026** | **Holberton School Rennes** — DWWM, RNCP niveau 5 · Diplômé avec les félicitations du jury |
-| **18 ans** | **Grande distribution** — Management, pilotage opérationnel et direction adjointe |
-| Formation initiale | BTS MUC (AFOREM) · Bac STI |
+<img src="./assets/profile-2027/journey.svg" width="1000" alt="2027 : ENI École Informatique, Concepteur développeur d'applications, RNCP niveau 6, admission confirmée. 2026 : OKWIND, stage full-stack avec React, TypeScript, Symfony, API Platform, tests et CI/CD. 2025–2026 : Holberton School Rennes, DWWM RNCP niveau 5, diplômé avec les félicitations du jury. 18 ans en grande distribution, management, pilotage opérationnel et direction adjointe. Cursus initial : BTS MUC et Bac STI." />
 
 <p align="center">
   <strong>Rennes · Bretagne · Télétravail</strong><br/>
