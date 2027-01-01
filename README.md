@@ -14,7 +14,7 @@
 
 # Développeur full-stack
 
-Développeur full-stack diplômé du titre professionnel **Développeur Web et Web Mobile (RNCP niveau 5)**, obtenu en novembre 2026 avec les félicitations du jury. Expérience professionnelle en développement chez OKWIND.
+Développeur full-stack diplômé du titre professionnel **Développeur Web et Web Mobile (RNCP niveau 5)**, obtenu en novembre 2026 avec les félicitations du jury. Expérience professionnelle full-stack chez OKWIND.
 
 Je conçois et développe des applications web, des API REST et des outils d'automatisation. Mes réalisations associent développement front-end et back-end, bases de données, tests automatisés et intégration continue. Mon expérience en management et direction adjointe complète ces compétences par une connaissance des enjeux métier et du pilotage de projets.
 
@@ -121,8 +121,8 @@ Contribution au développement et à la maintenance d'une application existante 
 | :-- | :-- | :-- |
 | **Jan. – oct. 2027** | ENI École Informatique, Chartres-de-Bretagne | Concepteur Développeur d'Applications (CDA), RNCP niveau 6 — admission confirmée, cursus du 11 janvier au 25 octobre |
 | **2025–2026** | Holberton School Rennes | Développeur Web et Web Mobile (DWWM), RNCP niveau 5 — obtenu en novembre 2026, félicitations du jury |
-| Formation initiale | AFOREM | BTS Management des unités commerciales |
-| Formation initiale | Lycée Saint-Étienne | Bac STI |
+| **2011–2013** | AFOREM, Rennes | BTS Management des unités commerciales (MUC), en alternance |
+| **2008–2010** | Lycée technique privé Saint-Étienne | Bac STI |
 
 ## Activité GitHub
 
