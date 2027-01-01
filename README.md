@@ -77,6 +77,16 @@ Je développe principalement des applications web full-stack et des outils d'aut
 
 Ma stack principale repose sur React, Node.js, Express, PostgreSQL et Python. Les autres technologies sont pratiquées ou en cours de consolidation.
 
+### Architecture et qualité logicielle
+
+<p align="center">
+  <img src="./assets/profile-2027/architecture.svg" width="1000" alt="Architecture de référence : interface React et TypeScript, API REST Node.js et Express, données PostgreSQL et Prisma ; Git, tests automatisés, Docker et CI/CD." />
+</p>
+
+<p align="center">
+  <img src="./assets/profile-2027/delivery.svg" width="1000" alt="Flux de développement : branche Git, tests, revue de pull request, intégration continue et livraison après validation." />
+</p>
+
 ## Expérience professionnelle
 
 ### OKWIND — Développeur full-stack (stage, 2026)
@@ -96,6 +106,10 @@ Développement sur une application existante, au sein d'un environnement structu
 18 ans d'expérience professionnelle en management d'équipes, pilotage opérationnel, gestion des priorités et compréhension des besoins métier. Des compétences complémentaires que je mobilise aujourd'hui dans la conception et le développement de produits logiciels.
 
 ## Formation
+
+<p align="center">
+  <img src="./assets/profile-2027/journey.svg" width="1000" alt="Parcours informatique : Holberton 2025–2026, titre DWWM obtenu ; OKWIND 2026, stage ; ENI 2027, formation CDA prévue." />
+</p>
 
 | Période | Établissement | Formation |
 | :-- | :-- | :-- |
