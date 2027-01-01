@@ -12,7 +12,7 @@
   <a href="mailto:ant.gousset@gmail.com"><img src="./assets/profile-2027/link-contact.svg" width="160" alt="Contact" /></a>
 </p>
 
-**Développeur full-stack diplômé (DWWM, RNCP niveau 5)**, avec une expérience professionnelle chez OKWIND. Je conçois des applications web, des API et des outils d'automatisation, en associant développement logiciel, qualité technique et compréhension des besoins métier.
+**Développeur full-stack diplômé (DWWM, RNCP niveau 5)**, avec une expérience professionnelle chez OKWIND et 18 ans de management opérationnel dans la grande distribution. Je conçois des applications web, des produits SaaS et des outils d'automatisation, de l'analyse du besoin à la livraison.
 
 ## Réalisations
 
@@ -20,8 +20,12 @@
 
 **KERNO** est une marketplace B2B qui facilite la découverte de fournisseurs, la consultation de catalogues et les demandes commerciales.
 
-- **Application :** interfaces magasins et fournisseurs, catalogue, authentification et gestion des rôles.
-- **Ingénierie :** API REST, PostgreSQL, tests automatisés, Docker et CI/CD.
+| Domaine | Réalisations techniques |
+| :-- | :-- |
+| **Application** | Interfaces magasins et fournisseurs, catalogue, recherche, demandes commerciales |
+| **Architecture** | API REST, logique métier, PostgreSQL, Prisma |
+| **Qualité & sécurité** | Authentification JWT, contrôle des accès par rôle, tests automatisés et revue de code |
+| **Infrastructure** | Docker, intégration continue, déploiement et runners auto-hébergés |
 
 `React` · `Node.js` · `Express` · `PostgreSQL` · `Prisma` · `Docker`
 
@@ -50,9 +54,19 @@
 
 ## Compétences techniques
 
-<img src="./assets/profile-2027/skills.svg" width="1000" alt="Front-end : JavaScript, TypeScript, React, Next.js, Tailwind CSS. Back-end et API : Node.js, Express, Python, PHP, Symfony, REST. Données : PostgreSQL, Prisma, SQL, MySQL, SQLite. DevOps et qualité : Docker, Linux, GitHub Actions, GitLab CI, Playwright, tests. IA et automatisation : agents IA, scripts, orchestration de workflows. Fondamentaux : C, Git, Shell, algorithmique, structures de données." />
+**Stack principale :** React · TypeScript · Node.js · Express · PostgreSQL · Python.
+
+<img src="./assets/profile-2027/skills.svg" width="1000" alt="Technologies et pratiques : front-end (JavaScript, TypeScript, React, Next.js, Tailwind CSS) ; back-end (Node.js, Express, Python, PHP, Symfony, REST) ; données (PostgreSQL, Prisma, SQL, MySQL, SQLite) ; DevOps (Docker, Linux, CI/CD, GitHub Actions, GitLab CI, VPS) ; qualité (Playwright, Cypress, Postman, tests d'intégration, revue de code) ; sécurité (JWT, RBAC, permissions, gestion des secrets) ; IA (Codex, Gemini, Ollama, scripts et orchestration d'agents) ; fondamentaux (C, Git, Shell, algorithmique, structures de données)." />
+
+Technologies pratiquées dans mes projets, ma formation et en entreprise. J'utilise les agents IA pour automatiser les tâches répétitives et accélérer les workflows, avec revue et validation des résultats.
+
+## Pratiques d'ingénierie
+
+<img src="./assets/profile-2027/engineering.svg" width="1000" alt="Concevoir : besoin et architecture. Développer : code et intégration. Vérifier : tests et revue. Livrer : CI/CD et validation." />
 
 ## Parcours professionnel & formation
+
+**DWWM obtenu en novembre 2026 avec les félicitations du jury**, stage full-stack chez OKWIND terminé en décembre. Admission à l'ENI pour le cursus CDA du 11 janvier au 25 octobre 2027.
 
 <img src="./assets/profile-2027/journey.svg" width="1000" alt="2027 : ENI École Informatique, Concepteur développeur d'applications, RNCP niveau 6, admission confirmée. 2026 : OKWIND, stage full-stack avec React, TypeScript, Symfony, API Platform, tests et CI/CD. 2025–2026 : Holberton School Rennes, DWWM RNCP niveau 5, diplômé avec les félicitations du jury. 18 ans en grande distribution, management, pilotage opérationnel et direction adjointe. Cursus initial : BTS MUC et Bac STI." />
 
