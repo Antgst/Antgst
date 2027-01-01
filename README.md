@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-2027/hero.svg" width="1000" alt="Antoine Gousset — Développeur full-stack, SaaS et IA appliquée." />
+  <img src="./assets/profile-2027/hero.svg" width="1000" alt="Antoine Gousset — Développeur full-stack, SaaS et IA appliquée. Rennes, France." />
 </p>
 
 <p align="center">
@@ -12,59 +12,94 @@
   <a href="mailto:ant.gousset@gmail.com"><strong>Contact</strong></a>
 </p>
 
-**Développeur full-stack diplômé (DWWM, RNCP niveau 5)**, avec une expérience professionnelle chez OKWIND. Je conçois des applications web, des API et des outils d'automatisation. Mon parcours de 18 ans dans la grande distribution, jusqu'à la direction adjointe, apporte une dimension métier et managériale à mon profil technique.
+**Développeur full-stack diplômé (DWWM, RNCP niveau 5)**, avec une expérience professionnelle chez OKWIND. Je conçois des applications web, des API et des outils d'automatisation, en associant développement logiciel, qualité technique et compréhension des besoins métier.
 
 ## Réalisations
 
+<img src="./assets/profile-2027/kerno.svg" width="1000" alt="KERNO — Marketplace SaaS B2B, projet phare" />
+
+**KERNO** est une marketplace B2B qui facilite la découverte de fournisseurs, la consultation de catalogues et les demandes commerciales.
+
+- **Application :** interfaces magasins et fournisseurs, catalogue, authentification et gestion des rôles.
+- **Ingénierie :** API REST, PostgreSQL, tests automatisés, Docker et CI/CD.
+
+`React` · `Node.js` · `Express` · `PostgreSQL` · `Prisma` · `Docker`
+
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/profile-2027/kerno.svg" width="500" alt="KERNO — Marketplace B2B" />
-      <p>Marketplace SaaS B2B : catalogue, gestion des rôles et demandes commerciales.</p>
-      <p><em>React · Node.js · PostgreSQL · Prisma · Docker</em></p>
+    <td width="33%" valign="top">
+      <a href="https://antgst-portfolio-v3.vercel.app"><img src="./assets/profile-2027/deep-space.svg" width="320" alt="Deep Space — Portfolio interactif" /></a>
+      <p>Portfolio immersif et interfaces 3D.</p>
+      <p><em>Next.js · TypeScript · Three.js</em></p>
+      <p><a href="https://antgst-portfolio-v3.vercel.app">Voir la démo</a></p>
     </td>
-    <td width="50%" valign="top">
-      <a href="https://antgst-portfolio-v3.vercel.app"><img src="./assets/profile-2027/deep-space.svg" width="500" alt="Deep Space — Portfolio interactif" /></a>
-      <p>Portfolio immersif et interfaces interactives en 3D.</p>
-      <p><em>Next.js · TypeScript · Three.js</em> · <a href="https://antgst-portfolio-v3.vercel.app">Démo</a></p>
+    <td width="33%" valign="top">
+      <img src="./assets/profile-2027/antdesk.svg" width="320" alt="AntDesk — Cockpit IA" />
+      <p>Pilotage des missions, agents IA et ressources de développement.</p>
+      <p><em>API · Python · Linux</em></p>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="./assets/profile-2027/antdesk.svg" width="500" alt="AntDesk — Cockpit de développement" />
-      <p>Cockpit de pilotage des agents IA, missions et ressources.</p>
-      <p><em>API · Python · Linux · Automatisation</em></p>
-    </td>
-    <td valign="top">
-      <img src="./assets/profile-2027/personal-core.svg" width="500" alt="Personal Core — Standards de développement" />
-      <p>Scripts, standards et workflows de développement reproductibles.</p>
+    <td width="33%" valign="top">
+      <img src="./assets/profile-2027/personal-core.svg" width="320" alt="Personal Core — Standards et workflows" />
+      <p>Scripts et standards d'ingénierie reproductibles.</p>
       <p><em>Python · Git · Markdown</em></p>
     </td>
   </tr>
 </table>
 
-Projets pédagogiques : <a href="https://github.com/Antgst-Holberton/holbertonschool-hbnb">HBnB Evolution</a> · <a href="https://github.com/Antgst-Holberton">Projets Holberton</a>. Les dépôts de KERNO, AntDesk et Personal Core sont privés.
+**Code consultable :** [HBnB Evolution](https://github.com/Antgst-Holberton/holbertonschool-hbnb) · [Projets Holberton](https://github.com/Antgst-Holberton). Les dépôts de KERNO, AntDesk et Personal Core sont privés.
 
 ## Compétences techniques
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nodejs,express,python,postgres,prisma,docker,linux,git,githubactions&amp;theme=dark&amp;perline=12" alt="JavaScript, TypeScript, React, Node.js, Express, Python, PostgreSQL, Prisma, Docker, Linux, Git et GitHub Actions" />
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Front-end</strong><br/>
+      <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind&amp;theme=dark" height="32" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS" /><br/>
+      JavaScript · TypeScript · React · Next.js · Tailwind CSS
+    </td>
+    <td width="50%" valign="top">
+      <strong>Back-end &amp; API</strong><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,python,php,symfony&amp;theme=dark" height="32" alt="Node.js, Express, Python, PHP, Symfony" /><br/>
+      Node.js · Express · Python · PHP · Symfony · REST
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>Données</strong><br/>
+      <img src="https://skillicons.dev/icons?i=postgres,prisma,mysql,sqlite&amp;theme=dark" height="32" alt="PostgreSQL, Prisma, MySQL, SQLite" /><br/>
+      PostgreSQL · Prisma · SQL · MySQL · SQLite
+    </td>
+    <td valign="top">
+      <strong>DevOps &amp; qualité</strong><br/>
+      <img src="https://skillicons.dev/icons?i=docker,linux,githubactions,gitlab&amp;theme=dark" height="32" alt="Docker, Linux, GitHub Actions, GitLab" /><br/>
+      Docker · Linux · CI/CD · Playwright · Tests d'intégration
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>IA &amp; automatisation</strong><br/>
+      <img src="https://skillicons.dev/icons?i=python,bash,powershell&amp;theme=dark" height="32" alt="Python, Bash, PowerShell" /><br/>
+      Agents IA · Scripts · Orchestration de workflows
+    </td>
+    <td valign="top">
+      <strong>Fondamentaux</strong><br/>
+      <img src="https://skillicons.dev/icons?i=c,git,bash&amp;theme=dark" height="32" alt="C, Git, Bash" /><br/>
+      C · Shell · Git · Algorithmique · Structures de données
+    </td>
+  </tr>
+</table>
 
-| Domaine | Technologies et pratiques |
-| :-- | :-- |
-| **Développement** | React, TypeScript, Node.js, Express, Python, REST |
-| **Données** | PostgreSQL, Prisma, SQL |
-| **Qualité & DevOps** | Playwright, Git, Docker, Linux, GitHub Actions, CI/CD |
-| **Automatisation** | Agents IA, scripts, orchestration de workflows |
-
-## Parcours professionnel et formation
+## Parcours professionnel & formation
 
 | Période | Parcours |
 | :-- | :-- |
-| **2027** | **ENI** — Concepteur Développeur d'Applications (niveau 6), admission confirmée |
-| **2026** | **OKWIND** — Stage full-stack : React, TypeScript, Symfony, API Platform, GitLab CI, tests |
-| **2025–2026** | **Holberton School Rennes** — DWWM (niveau 5), obtenu avec les félicitations du jury |
-| **18 ans** | **Grande distribution** — Management et direction adjointe |
+| **2027** | **ENI École Informatique** — CDA, RNCP niveau 6 · Admission confirmée |
+| **2026** | **OKWIND** — Stage full-stack · React, TypeScript, Symfony, API Platform, tests et CI/CD |
+| **2025–2026** | **Holberton School Rennes** — DWWM, RNCP niveau 5 · Diplômé avec les félicitations du jury |
+| **18 ans** | **Grande distribution** — Management, pilotage opérationnel et direction adjointe |
 | Formation initiale | BTS MUC (AFOREM) · Bac STI |
 
+<p align="center">
+  <strong>Rennes · Bretagne · Télétravail</strong><br/>
+  Ouvert aux opportunités de développement compatibles avec mon cursus.
+</p>
