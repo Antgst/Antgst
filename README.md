@@ -14,11 +14,11 @@
 
 # Développeur full-stack
 
-Titulaire du titre professionnel **Développeur Web et Web Mobile (RNCP niveau 5)**, obtenu en novembre 2026 avec les félicitations du jury. Après une première expérience en développement chez OKWIND, je poursuis mon cursus en 2027 à l'ENI École Informatique vers le titre de Concepteur Développeur d'Applications (niveau 6).
+Développeur full-stack diplômé du titre professionnel **Développeur Web et Web Mobile (RNCP niveau 5)**, obtenu en novembre 2026 avec les félicitations du jury. Expérience professionnelle en développement chez OKWIND.
 
-Je développe principalement des applications web full-stack et des outils d'automatisation, avec un intérêt particulier pour les architectures SaaS, les API, la qualité logicielle et l'intégration de l'IA. Mon expérience de 18 ans dans la grande distribution, jusqu'au poste de directeur adjoint, complète ce profil technique par une connaissance des enjeux métier et du pilotage opérationnel.
+Je conçois et développe des applications web, des API REST et des outils d'automatisation. Mes réalisations associent développement front-end et back-end, bases de données, tests automatisés et intégration continue. Mon expérience en management et direction adjointe complète ces compétences par une connaissance des enjeux métier et du pilotage de projets.
 
-**Rennes, France** · Ouvert aux opportunités de développement junior compatibles avec mon cursus, en région rennaise ou à distance.
+**Rennes, France** · Développement full-stack · SaaS · Automatisation
 
 ## Projets sélectionnés
 
@@ -26,14 +26,16 @@ Je développe principalement des applications web full-stack et des outils d'aut
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/profile-2027/kerno.svg" width="450" alt="KERNO — Marketplace SaaS B2B" />
-      <p>Marketplace B2B en développement pour faciliter la recherche de fournisseurs et les échanges commerciaux avec les magasins.</p>
-      <p><strong>Technique :</strong> API REST, authentification, rôles, catalogue, tests automatisés et CI/CD.</p>
+      <h3>KERNO — Marketplace B2B</h3>
+      <p>Application SaaS B2B dédiée à la découverte de fournisseurs, à la consultation de catalogues et aux demandes de contact ou de devis.</p>
+      <p><strong>Réalisations :</strong> API REST, authentification, gestion des rôles, catalogue, tests automatisés et CI/CD.</p>
       <p><strong>Stack :</strong> React, Node.js, Express, PostgreSQL, Prisma, Docker.</p>
-      <p><em>Projet entrepreneurial · Dépôt privé.</em></p>
+      <p><em>Projet entrepreneurial.</em></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://antgst-portfolio-v3.vercel.app"><img src="./assets/profile-2027/deep-space.svg" width="450" alt="Deep Space — Portfolio interactif" /></a>
-      <p>Portfolio personnel immersif, associant développement front-end, interfaces interactives et rendu 3D.</p>
+      <h3>Deep Space — Portfolio interactif</h3>
+      <p>Portfolio immersif associant interfaces interactives et rendu 3D.</p>
       <p><strong>Stack :</strong> Next.js, React, TypeScript, Three.js, React Three Fiber.</p>
       <p><a href="https://antgst-portfolio-v3.vercel.app"><strong>Voir la démonstration</strong></a></p>
     </td>
@@ -41,18 +43,22 @@ Je développe principalement des applications web full-stack et des outils d'aut
   <tr>
     <td valign="top">
       <img src="./assets/profile-2027/antdesk.svg" width="450" alt="AntDesk — Cockpit de développement" />
+      <h3>AntDesk — Cockpit de développement</h3>
       <p>Tableau de bord de suivi des missions, des agents IA et des ressources de développement.</p>
-      <p><strong>Technique :</strong> API, automatisation de tâches, processus Linux et observabilité.</p>
-      <p><em>Projet personnel · Dépôt privé.</em></p>
+      <p><strong>Réalisations :</strong> API de gestion des missions, file de tâches, suivi des états d'exécution et automatisation sous Linux.</p>
+      <p><em>Outil personnel.</em></p>
     </td>
     <td valign="top">
       <img src="./assets/profile-2027/personal-core.svg" width="450" alt="Personal Core — Outils et standards de développement" />
-      <p>Socle de documentation, scripts et workflows pour standardiser les pratiques de développement et la collaboration avec les agents IA.</p>
+      <h3>Personal Core — Developer tooling</h3>
+      <p>Socle de documentation, scripts et workflows reproductibles pour standardiser les pratiques de développement.</p>
       <p><strong>Stack :</strong> Python, Git, Markdown, scripts d'automatisation.</p>
-      <p><em>Projet personnel · Dépôt privé.</em></p>
+      <p><em>Outil personnel.</em></p>
     </td>
   </tr>
 </table>
+
+Les dépôts sources de KERNO, AntDesk et Personal Core sont privés.
 
 ### Projets de formation
 
@@ -75,7 +81,7 @@ Je développe principalement des applications web full-stack et des outils d'aut
 | **IA et automatisation** | Intégration d'agents IA, automatisation de workflows et validation des résultats |
 | **Fondamentaux** | C, Shell, algorithmique et structures de données |
 
-Ma stack principale repose sur React, Node.js, Express, PostgreSQL et Python. Les autres technologies sont pratiquées ou en cours de consolidation.
+**Stack principale :** React, Node.js, Express, PostgreSQL et Python.
 
 ### Architecture et qualité logicielle
 
@@ -91,7 +97,7 @@ Ma stack principale repose sur React, Node.js, Express, PostgreSQL et Python. Le
 
 ### OKWIND — Développeur full-stack (stage, 2026)
 
-Développement sur une application existante, au sein d'un environnement structuré autour de tickets, de revues de code, de tests et de pipelines d'intégration continue.
+Contribution au développement et à la maintenance d'une application existante : prise en charge de tickets, intégration front-end et back-end, tests et revues de code dans un environnement CI/CD.
 
 | Domaine | Environnement professionnel |
 | :-- | :-- |
@@ -113,7 +119,7 @@ Développement sur une application existante, au sein d'un environnement structu
 
 | Période | Établissement | Formation |
 | :-- | :-- | :-- |
-| **Jan. – oct. 2027** | ENI École Informatique, Chartres-de-Bretagne | Concepteur Développeur d'Applications (CDA), RNCP niveau 6 — admission confirmée, début le 11 janvier |
+| **Jan. – oct. 2027** | ENI École Informatique, Chartres-de-Bretagne | Concepteur Développeur d'Applications (CDA), RNCP niveau 6 — admission confirmée, cursus du 11 janvier au 25 octobre |
 | **2025–2026** | Holberton School Rennes | Développeur Web et Web Mobile (DWWM), RNCP niveau 5 — obtenu en novembre 2026, félicitations du jury |
 | Formation initiale | AFOREM | BTS Management des unités commerciales |
 | Formation initiale | Lycée Saint-Étienne | Bac STI |
